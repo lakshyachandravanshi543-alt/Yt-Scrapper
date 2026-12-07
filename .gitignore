@@ -1,0 +1,7 @@
+.env
+data/*.mp3
+data/*.webm
+qdrant_storage/
+__pycache__/
+venv/
+.venv/
